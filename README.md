@@ -1,0 +1,2 @@
+# SpectrumChoice
+Jogo plataforma
